@@ -6,7 +6,8 @@ import { P5 } from "./p5";
 
 /** Main app component */
 const App: VoidComponent = () => (
-	<div class="bg-grid fixed inset-0 text-xs leading-3 uppercase">
+	<div class="bg-contain bg-center bg-no-repeat  fixed inset-0 text-xs leading-3 uppercase"
+	style="background-image: url('/public/assets/tv.png');"> 
 		<P5 />
 
 		<Controls />

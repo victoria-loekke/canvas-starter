@@ -71,7 +71,7 @@ const P5: VoidComponent = () => {
 		<div
 			ref={setContainerRef}
 			style={{ "--scale": controls.scale }}
-			class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 scale-(--scale) bg-white"
+			class="absolute top-[450px] left-1/2 -translate-x-1/2 -translate-y-1/2 scale-(--scale) rounded-4xl overflow-hidden  bg-white"
 		></div>
 	);
 };

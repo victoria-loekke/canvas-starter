@@ -12,7 +12,7 @@ const setup = async (p5: typeof P5.prototype): Promise<void> => {
 const draw = (p5: typeof P5.prototype): void => {
 	const { currentFrame, circleRadius, circleSpeed, circleMovement } = controls;
 
-	p5.background("#ffffff");
+	p5.background("#000000");
 	p5.noStroke();
 
 	const centerX = p5.width * 0.5;
@@ -24,8 +24,12 @@ const draw = (p5: typeof P5.prototype): void => {
 		const y = circleMovement * p5.cos(currentFrame * randomSpeed) + p5.random(-centerY, centerY);
 
 		p5.fill(p5.random(0, 255), p5.random(0, 255), p5.random(0, 255));
-		p5.circle(centerX + x, centerY + y, circleRadius);
+		p5.square(centerX + x, centerY + y, circleRadius);
+		p5.circle(centerX + x+100, centerY + y+100, circleRadius);
+		
+
 	}
+
 };
 
 export { draw, setup };
