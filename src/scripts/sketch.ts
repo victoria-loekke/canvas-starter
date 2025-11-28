@@ -18,7 +18,7 @@ const draw = (p5: typeof P5.prototype): void => {
 	const centerX = p5.width * 0.5;
 	const centerY = p5.height * 0.5;
 
-	for (let i = 0; i < 100; i += 1) {
+	for (let i = 0; i < 200; i += 1) {
 		const randomSpeed = p5.random(circleSpeed - 0.001, circleSpeed + 0.001);
 		const x = circleMovement * p5.sin(currentFrame * randomSpeed) + p5.random(-centerX, centerX);
 		const y = circleMovement * p5.cos(currentFrame * randomSpeed) + p5.random(-centerY, centerY);
