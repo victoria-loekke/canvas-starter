@@ -9,11 +9,18 @@ const internal = createMutable({
 	exportProgress: 0,
 	isExporting: false,
 	hideMenu: false,
+
+	// Uploadet billede (p5.Image)
+	sourceImage: undefined as P5.Image | undefined,
+
+		// Uploadet video (p5.MediaElement)
+	sourceVideo: undefined as P5.MediaElement | undefined,
+	videoDuration: 0,
 });
 
 /** Controls store for state that is controlled by the user */
 const controls = createMutable({
-	// General
+		// General
 	width: 720,
 	height: 540,
 	scale: 1,
@@ -29,10 +36,23 @@ const controls = createMutable({
 	videoFormat: "mp4" as (typeof VIDEO_FORMATS)[number],
 	imageFormat: "png" as (typeof IMAGE_FORMATS)[number],
 
-	// Sketch
-	circleRadius: 16,
-	circleSpeed: 0.071,
-	circleMovement: 100,
+	// Sketch – dot text / image / video
+	text: "shecanplay",
+	dotSize: 18,
+	fontSize: 140,
+	dotColor: "#ff335f",
+	bgColor: "#f1f1f1",
+
+	gridStep: 14,
+	blurAmount: 0,
+	
+
+	// Modes
+	useImage: false,
+	useVideo: false,
+
+	// Video scrub-position (0–1 af videoens længde)
+	videoPosition: 0,
 });
 
 export { controls, internal };
